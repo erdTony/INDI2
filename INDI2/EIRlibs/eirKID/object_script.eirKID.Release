@@ -1,0 +1,16 @@
+INPUT(
+./release\eirKID.o
+./release\BaseIdString.o
+./release\BasicId.o
+./release\UniversalKey.o
+./release\BasicIdBehavior.o
+./release\KeyClass.o
+./release\ClassId.o
+./release\KeySegment.o
+./release\KeyInfo.o
+./release\KeyContext.o
+./release\BaseIdBehavior.o
+./release\KeyBuilder.o
+./release\KeyRegistry.o
+./release\KeySegmentList.o
+);

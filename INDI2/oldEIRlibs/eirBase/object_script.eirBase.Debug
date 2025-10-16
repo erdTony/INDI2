@@ -1,0 +1,16 @@
+INPUT(
+./debug\eirBase.o
+./debug\VersionInfo.o
+./debug\BaseIdBehavior.o
+./debug\AbstractIdString.o
+./debug\Enumeration.o
+./debug\KeyTypes.o
+./debug\KeyClassBehavior.o
+./debug\KeyClass.o
+./debug\UniversalKey.o
+./debug\Severity.o
+./debug\SeverityMask.o
+./debug\EightCC.o
+./debug\Library.o
+./debug\BaseLog.o
+);

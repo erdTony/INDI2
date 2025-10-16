@@ -1,0 +1,12 @@
+INPUT(
+./debug\eirBase.o
+./debug\Module.o
+./debug\VersionInfo.o
+./debug\Enumeration.o
+./debug\Severity.o
+./debug\SeverityMask.o
+./debug\BaseLog.o
+./debug\MemoryMonitorItem.o
+./debug\MemoryMonitor.o
+./debug\moc_MemoryMonitor.o
+);

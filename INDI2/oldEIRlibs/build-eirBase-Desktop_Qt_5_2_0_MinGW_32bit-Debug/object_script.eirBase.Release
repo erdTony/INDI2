@@ -1,0 +1,16 @@
+INPUT(
+./release\eirBase.o
+./release\VersionInfo.o
+./release\BaseIdBehavior.o
+./release\AbstractIdString.o
+./release\Enumeration.o
+./release\KeyTypes.o
+./release\KeyClassBehavior.o
+./release\KeyClass.o
+./release\UniversalKey.o
+./release\Severity.o
+./release\SeverityMask.o
+./release\EightCC.o
+./release\Library.o
+./release\BaseLog.o
+);

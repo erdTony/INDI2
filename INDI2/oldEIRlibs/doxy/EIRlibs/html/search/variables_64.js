@@ -1,0 +1,5 @@
+var searchData=
+[
+  ['day_5fms',['day_ms',['../class_millisecond_delta.html#a8a8bd95a94dca72b9ad3e2ae12e211d6',1,'MillisecondDelta']]],
+  ['description_5fs',['description_s',['../class_result_info_data.html#abf2fa507d6165fbf52c4785b183bd1e5',1,'ResultInfoData']]]
+];

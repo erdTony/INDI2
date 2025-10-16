@@ -1,0 +1,25 @@
+var class_matrix =
+[
+    [ "Matrix", "class_matrix.html#a2da0a5bd16e6e2bf901d7e2ddc00c268", null ],
+    [ "Matrix", "class_matrix.html#ad6f8556dda8e69e60274d0aa0b7a1bc0", null ],
+    [ "Matrix", "class_matrix.html#a5d05b7f4df0cb6b9395f1fdf6dc6aba2", null ],
+    [ "Matrix", "class_matrix.html#a2da0a5bd16e6e2bf901d7e2ddc00c268", null ],
+    [ "Matrix", "class_matrix.html#ad6f8556dda8e69e60274d0aa0b7a1bc0", null ],
+    [ "Matrix", "class_matrix.html#a5d05b7f4df0cb6b9395f1fdf6dc6aba2", null ],
+    [ "appendRow", "class_matrix.html#ad9c6aa23d4bce9013826df74c9e0c3a5", null ],
+    [ "appendRow", "class_matrix.html#ad9c6aa23d4bce9013826df74c9e0c3a5", null ],
+    [ "fill", "class_matrix.html#a139d520b6fcffa00001c160d57f3a05b", null ],
+    [ "fill", "class_matrix.html#a139d520b6fcffa00001c160d57f3a05b", null ],
+    [ "get", "class_matrix.html#a288a681449925286e186eeb4dbf1d017", null ],
+    [ "get", "class_matrix.html#a288a681449925286e186eeb4dbf1d017", null ],
+    [ "hasRow", "class_matrix.html#a7224c33e3c37add7c36eb63dfc8ba098", null ],
+    [ "hasRow", "class_matrix.html#a7224c33e3c37add7c36eb63dfc8ba098", null ],
+    [ "reserve", "class_matrix.html#a76f554bd9b01709c6290936e5ae45b85", null ],
+    [ "reserve", "class_matrix.html#a76f554bd9b01709c6290936e5ae45b85", null ],
+    [ "resize", "class_matrix.html#a6bd4f2737203be70bcbd6bb0173ea02e", null ],
+    [ "resize", "class_matrix.html#a6bd4f2737203be70bcbd6bb0173ea02e", null ],
+    [ "set", "class_matrix.html#a3f145038ca350142b9a46ddcf730d2ab", null ],
+    [ "set", "class_matrix.html#a3f145038ca350142b9a46ddcf730d2ab", null ],
+    [ "size", "class_matrix.html#a5cff9f3ed72395dc6729bbb6c8451cd1", null ],
+    [ "size", "class_matrix.html#a5cff9f3ed72395dc6729bbb6c8451cd1", null ]
+];

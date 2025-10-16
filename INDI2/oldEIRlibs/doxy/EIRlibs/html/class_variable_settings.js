@@ -1,0 +1,27 @@
+var class_variable_settings =
+[
+    [ "VariableSettings", "class_variable_settings.html#af0e6585ad1957fda03cd0aca7db165cc", null ],
+    [ "VariableSettings", "class_variable_settings.html#ab2b67cd8080036fcdfe5acad997b559b", null ],
+    [ "VariableSettings", "class_variable_settings.html#ad913ea5e8c46da2f858827177a517c0b", null ],
+    [ "VariableSettings", "class_variable_settings.html#a692cf6da10f45751bf6e2f7d5efc2d6c", null ],
+    [ "VariableSettings", "class_variable_settings.html#abe92deaf92a4910a4e8bc843cdb66b7a", null ],
+    [ "addNotify", "class_variable_settings.html#a2220f61b5532c52f72bd01b156a0a08d", null ],
+    [ "addTrigger", "class_variable_settings.html#abefaf9ed0c566a5324d0b55e91e5118f", null ],
+    [ "appName", "class_variable_settings.html#a5b08771f6d5c0f248d0aa43bf586d9a6", null ],
+    [ "fileName", "class_variable_settings.html#a4d7e05825fb6fc1e61c684b41cf2538e", null ],
+    [ "format", "class_variable_settings.html#aefc4f7b7fa70f5263bb722cd12d89454", null ],
+    [ "group", "class_variable_settings.html#a9dd6ca186a6fee229f1501723312c3ba", null ],
+    [ "notify", "class_variable_settings.html#a3c6eee8241205f6388b1b28475c5d574", null ],
+    [ "orgName", "class_variable_settings.html#acf3902eca49bb776dcdbc2aadb9f6789", null ],
+    [ "read", "class_variable_settings.html#a2101aff23333306f9f323e5afc6b5134", null ],
+    [ "read", "class_variable_settings.html#a7defb5fafbb65848ede2a8751d5bddce", null ],
+    [ "remove", "class_variable_settings.html#a9d418e2aade48d200bf44c6fbbf6088f", null ],
+    [ "removeAll", "class_variable_settings.html#a3d098ac1945ce797cc4c718afad1c9f7", null ],
+    [ "scope", "class_variable_settings.html#af573b66157fe16657b805966571c2e73", null ],
+    [ "settingName", "class_variable_settings.html#a8a2cacc0171f0adf33e7030bd0bf9316", null ],
+    [ "setUpdateMsec", "class_variable_settings.html#a0743529010782c72b07a6e8e58f3f88b", null ],
+    [ "status", "class_variable_settings.html#a15d01cef31b41f0223ee65dc94c2f7ad", null ],
+    [ "triggered", "class_variable_settings.html#ada6b222a3cda59aa48c489b934dc5713", null ],
+    [ "write", "class_variable_settings.html#aad20bd566075df9fbc9dd234c5c03bdf", null ],
+    [ "write", "class_variable_settings.html#a9166b34288adc5237e4e11d62c020f62", null ]
+];

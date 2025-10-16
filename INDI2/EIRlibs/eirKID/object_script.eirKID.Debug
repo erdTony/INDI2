@@ -1,0 +1,16 @@
+INPUT(
+./debug\eirKID.o
+./debug\BaseIdString.o
+./debug\BasicId.o
+./debug\UniversalKey.o
+./debug\BasicIdBehavior.o
+./debug\KeyClass.o
+./debug\ClassId.o
+./debug\KeySegment.o
+./debug\KeyInfo.o
+./debug\KeyContext.o
+./debug\BaseIdBehavior.o
+./debug\KeyBuilder.o
+./debug\KeyRegistry.o
+./debug\KeySegmentList.o
+);

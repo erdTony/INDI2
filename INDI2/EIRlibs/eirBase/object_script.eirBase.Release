@@ -1,0 +1,12 @@
+INPUT(
+./release\eirBase.o
+./release\Module.o
+./release\VersionInfo.o
+./release\Enumeration.o
+./release\Severity.o
+./release\SeverityMask.o
+./release\BaseLog.o
+./release\MemoryMonitorItem.o
+./release\MemoryMonitor.o
+./release\moc_MemoryMonitor.o
+);

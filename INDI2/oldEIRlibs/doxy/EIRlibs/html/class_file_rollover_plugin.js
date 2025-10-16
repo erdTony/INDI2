@@ -1,0 +1,27 @@
+var class_file_rollover_plugin =
+[
+    [ "FileRolloverPlugin", "class_file_rollover_plugin.html#ad3b16149993803cb6745e8a56027ce67", null ],
+    [ "enterArchive", "class_file_rollover_plugin.html#a8b1da1b7063c0294ec543e9ff2ddf056", null ],
+    [ "enterArchiving", "class_file_rollover_plugin.html#af729c3b83c97c2b58c394b929cfbd35c", null ],
+    [ "enterConfigured", "class_file_rollover_plugin.html#ab723fca147341b6ed080d54d74e049cf", null ],
+    [ "enterFirst", "class_file_rollover_plugin.html#afddcd947eea151e7826c6d65b817d5d5", null ],
+    [ "enterInitial", "class_file_rollover_plugin.html#acb06f662c23d2bff26bfc016125c7f78", null ],
+    [ "enterRemoving", "class_file_rollover_plugin.html#a6b49314440b2f374bc64cbfc25c32268", null ],
+    [ "enterRename", "class_file_rollover_plugin.html#aec86c8830400efb4ca93b7c629be9108", null ],
+    [ "enterRollover", "class_file_rollover_plugin.html#af0cca9a2f42341ba29f7afe78b503413", null ],
+    [ "enterRunning", "class_file_rollover_plugin.html#addbac93a986b8585fcbbffb702a83097", null ],
+    [ "enterStart", "class_file_rollover_plugin.html#a541805e2729f0c8976537fed86dee40c", null ],
+    [ "enterStop", "class_file_rollover_plugin.html#a8ece09b9b3fff7efaf7bf696b0cad0eb", null ],
+    [ "enterTerminate", "class_file_rollover_plugin.html#ab27882480fc2769cd3106f497c41cc48", null ],
+    [ "leaveArchive", "class_file_rollover_plugin.html#a02998ade70ece79a9cb2d2b5a6167f4a", null ],
+    [ "leaveArchiving", "class_file_rollover_plugin.html#a1efce17666a663bd0e1f864bfe48f1db", null ],
+    [ "leaveConfigured", "class_file_rollover_plugin.html#acb76f2321325d9d00dea9c1079397d93", null ],
+    [ "leaveFirst", "class_file_rollover_plugin.html#a1354b1ef9f9ed3f1103e3de352131e69", null ],
+    [ "leaveInitial", "class_file_rollover_plugin.html#a1162b903fde6edd307710ad5b3d0c35d", null ],
+    [ "leaveRemoving", "class_file_rollover_plugin.html#a2313603fdf2c37638f9c899f6fd5ed5c", null ],
+    [ "leaveRename", "class_file_rollover_plugin.html#a5ffede543c43da3a1f20344bd180155f", null ],
+    [ "leaveRollover", "class_file_rollover_plugin.html#a91e48b8875ae0f40dc7902892654d41a", null ],
+    [ "leaveRunning", "class_file_rollover_plugin.html#af0533bc45e94cdc7676011fc1169555f", null ],
+    [ "leaveStart", "class_file_rollover_plugin.html#a7da2886bc5b6d7be75b0dab8b9fdec26", null ],
+    [ "leaveStop", "class_file_rollover_plugin.html#a3819e6b4353077b5c2e3f52cf615429d", null ]
+];
